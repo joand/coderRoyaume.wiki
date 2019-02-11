@@ -1,1 +1,1 @@
-Welcome to the coderRoyaume wiki!
+Bienvenue à vous, voyageurs !
